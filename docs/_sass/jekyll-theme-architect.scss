@@ -432,6 +432,10 @@ footer a:hover {
   .inner {
     width: 93%;
   }
+  #content-wrapper .inner {
+    display: flex;
+    flex-direction: column;
+  }
   header {
     padding: 20px 0;
   }
@@ -475,8 +479,18 @@ footer a:hover {
     width: 100% ! important;
     box-sizing: border-box;
   }
+  aside#sidebar {
+    order: 1;
+  }
+  #main-content,
   #content-wrapper.has-toc #main-content {
     margin: 0;
+  }
+  #main-content {
+    order: 2;
+  }
+  aside#toc-sidebar {
+    order: 3;
   }
   aside#sidebar {
     min-height: 0;
